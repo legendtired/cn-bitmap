@@ -353,6 +353,12 @@
         "mitsubishi_got1000_unicode_gothic_16",
         "mitsubishi_got1000_unicode_mincho_16"
       ]
+    },
+    {
+      "sourceManifest": "release-apple2-super-chinese.json",
+      "ids": [
+        "apple2_super_chinese_a_15x14"
+      ]
     }
   ]
 }

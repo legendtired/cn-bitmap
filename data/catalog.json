@@ -19488,5 +19488,92 @@
       ],
       "checkedOn": "2026-12-04"
     }
+  },
+  {
+    "id": "apple2_super_chinese_a_15x14",
+    "name": "Apple II《超级中文系统》A 盘 · 15×14",
+    "family": "Apple II 超级中文系统",
+    "width": 15,
+    "height": 14,
+    "cellWidth": 15,
+    "cellHeight": 14,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "未分类"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/apple2_super_chinese_a_15x14.png",
+    "specimenWidth": 180,
+    "specimenHeight": 14,
+    "specimenSha256": "9197fe3ec09a278178e53cc24420f56d1c43a19415eee7b40b19c05058b7120a",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "",
+    "sampleKind": "standard",
+    "sampleLabel": "A 盘原存 15×14 汉字；标点留空。",
+    "coverage": "恢复 GB2312 一级 3,754 个非空汉字，55-60 槽为空；未取到样文标点或半角英数。",
+    "missing": [
+      "，",
+      "。"
+    ],
+    "hanMissing": [
+      "，",
+      "。"
+    ],
+    "asciiMissing": [],
+    "asciiOrigin": "absent",
+    "sourceUrl": "https://archive.org/details/Apple_II_Chinese_Materials_Collection",
+    "sourceLabel": "Apple II 中文资料合集（保存档）",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "仅展示固定短样图、来源与重绘方法，不发布完整字体、盘镜像或转换 BDF。",
+    "provenance": "直接静态读取第三方保存档中的 supchisys36fontsA(40).PO。存档画面署广东工学院机械制造工艺及设备专业、监制关永健，发行年份及字稿设计者待考。",
+    "notes": "A 盘与 HZK14、HZK16、萤火飞 14 点、ISAS 宋体 16 点的 3,754 个共同汉字均未见完全同形；与文泉驿 14 点仅一字同形。同档案 B 盘 15×16 与 HZK16 在可比较的 4,142 个区位中有 1,301 字同形，保留为相关来源、不单列，传播关系待考。均仅去除字形四周空白后比较。",
+    "layoutNote": "保留 15 列×14 行原字框，不拉伸或补字；展示步长不作为实机度量。",
+    "nativeEvidence": {
+      "summary": "A 盘每条 32 字节含两字节区位，余 30 字节为 15 列字模的上下两个 7 行分组。",
+      "sourceUrl": "https://archive.org/details/Apple_II_Chinese_Materials_Collection",
+      "storageCell": [
+        15,
+        14
+      ],
+      "effectiveCell": [
+        15,
+        14
+      ],
+      "bitsPerPixel": 1,
+      "gb2312Han": 3754,
+      "nativeAscii": 0,
+      "sourceSha256": "2a6f6d3fd80ea1914962d2e598bb17f982fc39ceecf2ea3a705b749315042e5a"
+    },
+    "priority": 0,
+    "sourceIndex": 311,
+    "searchKeywords": [
+      "supchisys36",
+      "关永健",
+      "關永健",
+      "Super Chinese System"
+    ],
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "原来源页可查档案；本站不附整套字模。",
+      "links": [
+        {
+          "label": "Apple II 中文资料合集",
+          "url": "https://archive.org/details/Apple_II_Chinese_Materials_Collection",
+          "action": "source"
+        },
+        {
+          "label": "原生字样与重绘说明",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/apple2-super-chinese-a-15x14.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-20"
+    }
   }
 ]

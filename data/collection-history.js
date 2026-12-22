@@ -369,6 +369,12 @@ window.FONT_COLLECTION_HISTORY = {
         "mac_system71_kai_24",
         "mac_system71_hei_16"
       ]
+    },
+    {
+      "sourceManifest": "release-pku-bddos-ft16.json",
+      "ids": [
+        "pku_bddos_ft_cclib_16"
+      ]
     }
   ]
 };

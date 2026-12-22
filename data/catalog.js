@@ -20000,5 +20000,88 @@ window.FONT_CATALOG = [
       ],
       "checkedOn": "2026-12-22"
     }
+  },
+  {
+    "id": "pku_bddos_ft_cclib_16",
+    "name": "北大中文 DOS 繁体屏显 · 16×16",
+    "family": "北大中文 DOS",
+    "width": 16,
+    "height": 16,
+    "cellWidth": 16,
+    "cellHeight": 16,
+    "scripts": [
+      "繁体"
+    ],
+    "styles": [
+      "宋体 / 明朝"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/pku_bddos_ft_cclib_16.png",
+    "specimenWidth": 192,
+    "specimenHeight": 16,
+    "specimenSha256": "94c4e320fd78fcf564587b1fc8a87c3c988b64439f47cb3878a5efd162642c5a",
+    "text": "視野無限廣，窗外有藍天。",
+    "asciiText": "",
+    "sampleKind": "standard",
+    "sampleLabel": "原盘繁体屏显点阵；无替代或补绘。",
+    "coverage": "13,457 个 Unicode 映射，其中 13,061 个非空汉字",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "absent",
+    "sourceUrl": "https://software-archive.tifan.la/archive/cd13/index.html",
+    "sourceLabel": "software-archive.tifan.la：方正 V6.01 保存盘",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "未确认开放再分发授权；公开只展示固定样字。",
+    "provenance": "software-archive.tifan.la CD13/000，方正 V6.01 保存件；第 1 盘 FT_CCLIB 和第 2 盘 LDAYI.EXE 内嵌的 Big5→748 表。",
+    "notes": "简体屏显与 GuoBiao 国标宋体高度重复，不在此条目。繁体与 CCDOS 繁体明体部分同形，不是整套重复。",
+    "layoutNote": "保留原始 16×16 字框；字进与基线不作实机断言。",
+    "nativeEvidence": {
+      "summary": "FT_CCLIB 原始 1-bit 位图，经同套盘的 Big5→748 内嵌表定位。",
+      "sourceUrl": "https://software-archive.tifan.la/archive/cd13/index.html",
+      "storageCell": [
+        16,
+        16
+      ],
+      "effectiveCell": [
+        16,
+        16
+      ],
+      "bitsPerPixel": 1,
+      "big5HanNonempty": 13061,
+      "nativeAscii": 0,
+      "sourceSha256": "f157bfa1ab19ed2df881bbbdc9cbf85f36bcddc7429469f77467890df171b002"
+    },
+    "sourceIndex": 317,
+    "priority": 0,
+    "searchKeywords": [
+      "方正",
+      "748",
+      "FT_CCLIB",
+      "BDDOS",
+      "Big5",
+      "V6.01"
+    ],
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "可从存档目录定位原盘；本站只展示固定短样，不提供完整字体下载。",
+      "links": [
+        {
+          "label": "原盘保存目录和手册",
+          "url": "https://software-archive.tifan.la/archive/cd13/index.html",
+          "action": "source"
+        },
+        {
+          "label": "转码与比对说明",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/pku-bddos-ft16.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    }
   }
 ];

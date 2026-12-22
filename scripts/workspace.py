@@ -16,7 +16,7 @@ a=p.parse_args()
 if a.command=='build':run([sys.executable,'scripts/generate_static.py'])
 elif a.command=='check':
  run(['node','--check','app.js'])
- run([sys.executable,'scripts/check_mac_system71_release.py'])
+ run([sys.executable,'scripts/check_pku_bddos_ft16_release.py'])
  print('Static/logic checks finished. Real-browser checks were not run by this command.')
 elif a.command=='apply-preview':run([sys.executable,'scripts/apply_preview.py','--id',a.id,'--report',a.report,'--reviewed-source-and-glyphs'])
 elif a.command=='research-status':

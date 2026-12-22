@@ -2116,7 +2116,7 @@ window.FONT_CATALOG = [
     "asciiText": "0123456789 AaBb GgMm !?:+-.",
     "sourceUrl": "https://www.ibiblio.org/pub/packages/ccic/software/fonts/gb/hbf/",
     "sourceLabel": "来源项目 / 资料页",
-    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。",
+    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。 简体 Macintosh CH-1.2、CH-6.0.3、CH-6.0.7 与 Chinese Language Kit 1.0 的北京 16 点为同一套汉字；CLK 1.0 与本条 HBF 的 6,763 个 GB2312 汉字原位全同。简体 System 7.1 的另一个「宋体16」有 6,156／6,763 字同形，记为近似版本，不单列。",
     "licenseStatus": "许可待核实",
     "licenseNote": "\"This HBF header file is in the public domain.\" / \"The hanzi bitmap files are ccsym.16, Beijing16.1, and Beijing16.2\"；头文件许可不代表原字模许可。",
     "provenance": "直接读取 HBF 指定的历史二进制字模及码段，未从 TTF 栅格化。",
@@ -2146,6 +2146,11 @@ window.FONT_CATALOG = [
           "label": "查看来源",
           "url": "https://www.ibiblio.org/pub/packages/ccic/software/fonts/gb/hbf/",
           "action": "source"
+        },
+        {
+          "label": "早期 Macintosh 原盘与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
         }
       ],
       "checkedOn": "2026-10-23",
@@ -2295,7 +2300,7 @@ window.FONT_CATALOG = [
     "asciiText": "0123456789 AaBb GgMm !?:+-.",
     "sourceUrl": "https://github.com/aguegu/BitmapFont",
     "sourceLabel": "来源项目 / 资料页",
-    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。",
+    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。 早期 Macintosh 简体 System 7.1 原盘「宋体24」与 Chinese Language Kit 1.0 的 Song24 数据叉全同；与本条 6,763 个 GB2312 汉字有 6,762 个原位同形，仅「殊」相差 27 点。作为版本证据，不据此判定作者或流传方向。",
     "licenseStatus": "已有许可线索",
     "licenseNote": "原仓库工具代码标 GPL-3.0，并不自动授予历史字模权利。后续考据明确提示 HZK 字模并非公有领域；本次仅作样文效果比较，商用须另查授权。",
     "provenance": "直接解码公开 HZK 二进制定长点阵，未从 TTF 栅格化；原始设计者及是否逐点手修尚未证实。",
@@ -2330,6 +2335,11 @@ window.FONT_CATALOG = [
           "label": "查看源文件或来源",
           "url": "https://github.com/aguegu/BitmapFont/blob/HEAD/font/HZK24S",
           "action": "source"
+        },
+        {
+          "label": "早期 Macintosh 原盘与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
         }
       ],
       "checkedOn": "2026-11-05",
@@ -5989,7 +5999,7 @@ window.FONT_CATALOG = [
     "asciiText": "0123456789 AaBb GgMm !?:+-.",
     "sourceUrl": "https://github.com/justrajdeep/fonts",
     "sourceLabel": "来源项目 / 资料页",
-    "notes": "覆盖情况仅指选定原生点阵字号，不代表同文件的矢量层。 统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。",
+    "notes": "覆盖情况仅指选定原生点阵字号，不代表同文件的矢量层。 统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。 简体 System 7.1 原盘黑体 24 是早期近似版本：6,763 个共同汉字中有 6,407 个同形（仅去外空白，不缩放），不单列。",
     "licenseStatus": "已有许可线索",
     "licenseNote": "Apple/DynaLab/Shanghai Ikarus 等原厂版权所有的专有系统字体（具体见 copyright_notice），未发现开放再分发许可；公开镜像不等于商用授权。仅作历史研究样张，不分发字库或字模文件。",
     "provenance": "Hei 6.1d3e1；直接解析 bdat/bloc 第 3 个 1-bit 原生点阵 strike，ppem=24×24。按用户要求选择字体支持的简体或繁体样句，以实际 Unicode 字符查询，不把简体码位伪装成繁体字形。只调整空白画布以容纳原始 bearing，glyph_x_offsets 与 glyph_widths 保留真实 overhang 和 advance；未栅格化轮廓或借字。",
@@ -6024,6 +6034,11 @@ window.FONT_CATALOG = [
           "label": "查看源文件或来源",
           "url": "https://github.com/justrajdeep/fonts/blob/HEAD/Hei.ttf",
           "action": "source"
+        },
+        {
+          "label": "早期 Macintosh 原盘与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
         }
       ],
       "checkedOn": "2026-11-05",
@@ -8260,7 +8275,7 @@ window.FONT_CATALOG = [
     "asciiText": "0123456789 AaBb GgMm !?:+-.",
     "sourceUrl": "https://github.com/justrajdeep/fonts",
     "sourceLabel": "来源项目 / 资料页",
-    "notes": "覆盖情况仅指选定原生点阵字号，不代表同文件的矢量层。 统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。",
+    "notes": "覆盖情况仅指选定原生点阵字号，不代表同文件的矢量层。 统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。 Chinese Language Kit 1.0 的 Taipei 16 是早期近似版本：13,061 个共同汉字中有 12,595 个与本条同形（仅去外空白，不缩放）。不等同 ETen 同名字体，不另列条目。",
     "licenseStatus": "已有许可线索",
     "licenseNote": "Apple/DynaLab/Shanghai Ikarus 等原厂版权所有的专有系统字体（具体见 copyright_notice），未发现开放再分发许可；公开镜像不等于商用授权。仅作历史研究样张，不分发字库或字模文件。",
     "provenance": "Apple LiSung 6.1d1e2；直接解析 bdat/bloc 第 2 个 1-bit 原生点阵 strike，ppem=16×16。按用户要求选择字体支持的简体或繁体样句，以实际 Unicode 字符查询，不把简体码位伪装成繁体字形。只调整空白画布以容纳原始 bearing，glyph_x_offsets 与 glyph_widths 保留真实 overhang 和 advance；未栅格化轮廓或借字。",
@@ -8295,6 +8310,11 @@ window.FONT_CATALOG = [
           "label": "查看源文件或来源",
           "url": "https://github.com/justrajdeep/fonts/blob/HEAD/Apple%20LiSung%20Light.ttf",
           "action": "source"
+        },
+        {
+          "label": "早期 Macintosh 原盘与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
         }
       ],
       "checkedOn": "2026-11-05",
@@ -19574,6 +19594,411 @@ window.FONT_CATALOG = [
         }
       ],
       "checkedOn": "2026-12-20"
+    }
+  },
+  {
+    "id": "mac_system71_fangsong_16",
+    "name": "Macintosh System 7.1 仿宋 · 16×16",
+    "family": "Macintosh System 7.1 简体中文",
+    "width": 16,
+    "height": 16,
+    "cellWidth": 16,
+    "cellHeight": 16,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "仿宋"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/mac_system71_fangsong_16.png",
+    "specimenWidth": 192,
+    "specimenHeight": 16,
+    "specimenSha256": "de56f6f2fa6da48083f52ed3fce84511dcee26a55d724acd42d0fa568b7bbfdf",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "",
+    "sampleKind": "standard",
+    "sampleLabel": "原盘点阵；保留全角标点。",
+    "coverage": "7445 个标准 GB2312 Unicode 映射，含完整 6,763 个汉字；预览不混用系统西文。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "absent",
+    "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+    "sourceLabel": "ClassicMacs：中文系统软件保存目录",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "未确认开放再分发授权。公开仅固定字样和来源，不提供原盘或完整字库。",
+    "provenance": "静态读取第三方保存的简体 Macintosh System 7.1，Chinese Fonts 10 软盘中的 仿宋体16 原生 fbit 数据叉与映射资源。盘内日期不是字形设计日期。",
+    "notes": "与已收 ISAS 仿宋和人偶仿宋的 6,763 个共同汉字均无同形。 比对仅去字形周围空白，不缩放。",
+    "layoutNote": "保留原存储框；预览排版不表述为实机基线或字进。",
+    "nativeEvidence": {
+      "summary": "原盘保留的 1-bit 汉字点阵；未从矢量轮廓取模。",
+      "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+      "storageCell": [
+        16,
+        16
+      ],
+      "effectiveCell": [
+        16,
+        16
+      ],
+      "bitsPerPixel": 1,
+      "gb2312Han": 6763,
+      "nativeAscii": 0,
+      "sourceSha256": "797bbe30d048f2b918e21cebe4a9b12fca8b05d43416bbcd0025d714eab4e649"
+    },
+    "sourceIndex": 312,
+    "priority": 0,
+    "searchKeywords": [
+      "Mac OS",
+      "苹果",
+      "系统 7.1",
+      "Chinese Fonts 10"
+    ],
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "可从保存目录定位简体 System 7.1，仅展示固定短样。",
+      "links": [
+        {
+          "label": "系统软件保存目录",
+          "url": "https://classicmacs.sourceforge.io/ssw_en.html",
+          "action": "source"
+        },
+        {
+          "label": "原盘字样与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    }
+  },
+  {
+    "id": "mac_system71_fangsong_24",
+    "name": "Macintosh System 7.1 仿宋 · 24×24",
+    "family": "Macintosh System 7.1 简体中文",
+    "width": 24,
+    "height": 24,
+    "cellWidth": 24,
+    "cellHeight": 24,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "仿宋"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/mac_system71_fangsong_24.png",
+    "specimenWidth": 288,
+    "specimenHeight": 24,
+    "specimenSha256": "50b548a0bff2ffcea538fec7727a60b585f23c2d2a7ca08943ee45502f7f1886",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "",
+    "sampleKind": "standard",
+    "sampleLabel": "原盘点阵；保留全角标点。",
+    "coverage": "7445 个标准 GB2312 Unicode 映射，含完整 6,763 个汉字；预览不混用系统西文。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "absent",
+    "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+    "sourceLabel": "ClassicMacs：中文系统软件保存目录",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "未确认开放再分发授权。公开仅固定字样和来源，不提供原盘或完整字库。",
+    "provenance": "静态读取第三方保存的简体 Macintosh System 7.1，Chinese Fonts 10 软盘中的 仿宋体24 原生 fbit 数据叉与映射资源。盘内日期不是字形设计日期。",
+    "notes": "与 HZK24F 的 6,763 个共同汉字仅 1 字同形。 比对仅去字形周围空白，不缩放。",
+    "layoutNote": "保留原存储框；预览排版不表述为实机基线或字进。",
+    "nativeEvidence": {
+      "summary": "原盘保留的 1-bit 汉字点阵；未从矢量轮廓取模。",
+      "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+      "storageCell": [
+        24,
+        24
+      ],
+      "effectiveCell": [
+        24,
+        24
+      ],
+      "bitsPerPixel": 1,
+      "gb2312Han": 6763,
+      "nativeAscii": 0,
+      "sourceSha256": "731e3327524ac5f9b1bd93a026b5aedd99844a591d75f7c79de77a1eb0207de6"
+    },
+    "sourceIndex": 313,
+    "priority": 0,
+    "searchKeywords": [
+      "Mac OS",
+      "苹果",
+      "系统 7.1",
+      "Chinese Fonts 10"
+    ],
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "可从保存目录定位简体 System 7.1，仅展示固定短样。",
+      "links": [
+        {
+          "label": "系统软件保存目录",
+          "url": "https://classicmacs.sourceforge.io/ssw_en.html",
+          "action": "source"
+        },
+        {
+          "label": "原盘字样与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    }
+  },
+  {
+    "id": "mac_system71_kai_16",
+    "name": "Macintosh System 7.1 楷体 · 16×16",
+    "family": "Macintosh System 7.1 简体中文",
+    "width": 16,
+    "height": 16,
+    "cellWidth": 16,
+    "cellHeight": 16,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "楷体"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/mac_system71_kai_16.png",
+    "specimenWidth": 192,
+    "specimenHeight": 16,
+    "specimenSha256": "cce1a8183d9089d56a77b7ed041839b803c2e6a59fbf68ad92a869e4162ee998",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "",
+    "sampleKind": "standard",
+    "sampleLabel": "原盘点阵；保留全角标点。",
+    "coverage": "7445 个标准 GB2312 Unicode 映射，含完整 6,763 个汉字；预览不混用系统西文。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "absent",
+    "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+    "sourceLabel": "ClassicMacs：中文系统软件保存目录",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "未确认开放再分发授权。公开仅固定字样和来源，不提供原盘或完整字库。",
+    "provenance": "静态读取第三方保存的简体 Macintosh System 7.1，Chinese Fonts 21 软盘中的 楷体16 原生 fbit 数据叉与映射资源。盘内日期不是字形设计日期。",
+    "notes": "与后版 Ikarus Kai 16 的 6,763 个共同汉字仅 2 字同形。 比对仅去字形周围空白，不缩放。",
+    "layoutNote": "保留原存储框；预览排版不表述为实机基线或字进。",
+    "nativeEvidence": {
+      "summary": "原盘保留的 1-bit 汉字点阵；未从矢量轮廓取模。",
+      "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+      "storageCell": [
+        16,
+        16
+      ],
+      "effectiveCell": [
+        16,
+        16
+      ],
+      "bitsPerPixel": 1,
+      "gb2312Han": 6763,
+      "nativeAscii": 0,
+      "sourceSha256": "0646def6fe7f6d5fba76b5357b7414d05e2467e866a5fa84fddb2e5bb14c5f79"
+    },
+    "sourceIndex": 314,
+    "priority": 0,
+    "searchKeywords": [
+      "Mac OS",
+      "苹果",
+      "系统 7.1",
+      "Chinese Fonts 21"
+    ],
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "可从保存目录定位简体 System 7.1，仅展示固定短样。",
+      "links": [
+        {
+          "label": "系统软件保存目录",
+          "url": "https://classicmacs.sourceforge.io/ssw_en.html",
+          "action": "source"
+        },
+        {
+          "label": "原盘字样与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    }
+  },
+  {
+    "id": "mac_system71_kai_24",
+    "name": "Macintosh System 7.1 楷体 · 24×24",
+    "family": "Macintosh System 7.1 简体中文",
+    "width": 24,
+    "height": 24,
+    "cellWidth": 24,
+    "cellHeight": 24,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "楷体"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/mac_system71_kai_24.png",
+    "specimenWidth": 288,
+    "specimenHeight": 24,
+    "specimenSha256": "9448bd40fd7203e3a42544a501db47a0a1fd242df6b76dd9f7a63e7d30117c97",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "",
+    "sampleKind": "standard",
+    "sampleLabel": "原盘点阵；保留全角标点。",
+    "coverage": "7445 个标准 GB2312 Unicode 映射，含完整 6,763 个汉字；预览不混用系统西文。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "absent",
+    "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+    "sourceLabel": "ClassicMacs：中文系统软件保存目录",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "未确认开放再分发授权。公开仅固定字样和来源，不提供原盘或完整字库。",
+    "provenance": "静态读取第三方保存的简体 Macintosh System 7.1，Chinese Fonts 21 软盘中的 楷体24 原生 fbit 数据叉与映射资源。盘内日期不是字形设计日期。",
+    "notes": "与后版 Ikarus Kai 24 的 6,763 个共同汉字有 2,414 字同形。 比对仅去字形周围空白，不缩放。",
+    "layoutNote": "保留原存储框；预览排版不表述为实机基线或字进。",
+    "nativeEvidence": {
+      "summary": "原盘保留的 1-bit 汉字点阵；未从矢量轮廓取模。",
+      "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+      "storageCell": [
+        24,
+        24
+      ],
+      "effectiveCell": [
+        24,
+        24
+      ],
+      "bitsPerPixel": 1,
+      "gb2312Han": 6763,
+      "nativeAscii": 0,
+      "sourceSha256": "1765244c2966279d184e5f655e5e800e4de1c6304fda7e9f78ded6898e8d21b4"
+    },
+    "sourceIndex": 315,
+    "priority": 0,
+    "searchKeywords": [
+      "Mac OS",
+      "苹果",
+      "系统 7.1",
+      "Chinese Fonts 21"
+    ],
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "可从保存目录定位简体 System 7.1，仅展示固定短样。",
+      "links": [
+        {
+          "label": "系统软件保存目录",
+          "url": "https://classicmacs.sourceforge.io/ssw_en.html",
+          "action": "source"
+        },
+        {
+          "label": "原盘字样与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-22"
+    }
+  },
+  {
+    "id": "mac_system71_hei_16",
+    "name": "Macintosh System 7.1 黑体 · 16×16",
+    "family": "Macintosh System 7.1 简体中文",
+    "width": 16,
+    "height": 16,
+    "cellWidth": 16,
+    "cellHeight": 16,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "黑体"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/mac_system71_hei_16.png",
+    "specimenWidth": 192,
+    "specimenHeight": 16,
+    "specimenSha256": "00c71048395d42080769429c0d64e25146d70d88fc13c4f26a2a6e2bba15c13a",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "",
+    "sampleKind": "standard",
+    "sampleLabel": "原盘点阵；保留全角标点。",
+    "coverage": "7445 个标准 GB2312 Unicode 映射，含完整 6,763 个汉字；预览不混用系统西文。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "absent",
+    "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+    "sourceLabel": "ClassicMacs：中文系统软件保存目录",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "未确认开放再分发授权。公开仅固定字样和来源，不提供原盘或完整字库。",
+    "provenance": "静态读取第三方保存的简体 Macintosh System 7.1，Chinese Fonts 15 软盘中的 黑体16 原生 fbit 数据叉与映射资源。盘内日期不是字形设计日期。",
+    "notes": "与后版 Ikarus Hei 16 的 6,763 个共同汉字仅 3 字同形。 比对仅去字形周围空白，不缩放。",
+    "layoutNote": "保留原存储框；预览排版不表述为实机基线或字进。",
+    "nativeEvidence": {
+      "summary": "原盘保留的 1-bit 汉字点阵；未从矢量轮廓取模。",
+      "sourceUrl": "https://classicmacs.sourceforge.io/ssw_en.html",
+      "storageCell": [
+        16,
+        16
+      ],
+      "effectiveCell": [
+        16,
+        16
+      ],
+      "bitsPerPixel": 1,
+      "gb2312Han": 6763,
+      "nativeAscii": 0,
+      "sourceSha256": "e8f360dc4ac197d5ee28264347f10ab89fa0b94853d45b4298e9ad22e9323c84"
+    },
+    "sourceIndex": 316,
+    "priority": 0,
+    "searchKeywords": [
+      "Mac OS",
+      "苹果",
+      "系统 7.1",
+      "Chinese Fonts 15"
+    ],
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "可从保存目录定位简体 System 7.1，仅展示固定短样。",
+      "links": [
+        {
+          "label": "系统软件保存目录",
+          "url": "https://classicmacs.sourceforge.io/ssw_en.html",
+          "action": "source"
+        },
+        {
+          "label": "原盘字样与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-22"
     }
   }
 ];

@@ -1,25 +1,25 @@
 {
   "catalogVersion": 17,
-  "rows": 274,
+  "rows": 279,
   "minCellHeight": 8,
   "maxCellHeight": 64,
   "sizeScope": "No 8–32px restriction; native pixel design evidence and remaining uncertainty recorded",
   "sampleKinds": {
-    "standard": 262,
+    "standard": 267,
     "partial": 7,
     "osd": 4,
     "reference": 1
   },
   "scripts": {
-    "简体": 166,
+    "简体": 171,
     "繁体": 149
   },
-  "nativePngCount": 273,
-  "standardChineseComplete": 261,
+  "nativePngCount": 278,
+  "standardChineseComplete": 266,
   "partialChinese": 8,
   "standardAsciiComplete": 208,
   "partialAscii": 10,
-  "ordinaryRows": 269,
+  "ordinaryRows": 274,
   "fontFilesIncluded": 0,
   "glyphDataIncluded": false,
   "emptyLineOmission": {
@@ -33,7 +33,7 @@
   },
   "referenceRows": 1,
   "ordinaryAsciiRows": 218,
-  "ordinaryWithoutAsciiEvaluation": 51,
+  "ordinaryWithoutAsciiEvaluation": 56,
   "coverageRule": "Reference screenshots/standard diagrams are not glyph coverage tests. Fullwidth samples and sources without ASCII are not counted as complete ordinary ASCII.",
   "variableGridRows": 2,
   "renderOmittedRows": 1,

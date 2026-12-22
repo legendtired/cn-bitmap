@@ -359,6 +359,16 @@
       "ids": [
         "apple2_super_chinese_a_15x14"
       ]
+    },
+    {
+      "sourceManifest": "release-mac-system71.json",
+      "ids": [
+        "mac_system71_fangsong_16",
+        "mac_system71_fangsong_24",
+        "mac_system71_kai_16",
+        "mac_system71_kai_24",
+        "mac_system71_hei_16"
+      ]
     }
   ]
 }

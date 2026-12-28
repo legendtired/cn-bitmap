@@ -375,6 +375,12 @@ window.FONT_COLLECTION_HISTORY = {
       "ids": [
         "pku_bddos_ft_cclib_16"
       ]
+    },
+    {
+      "sourceManifest": "release-solaris-euc14-20261228.json",
+      "ids": [
+        "sun_gb2312_song_14"
+      ]
     }
   ]
 };

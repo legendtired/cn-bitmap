@@ -1932,7 +1932,7 @@
     "asciiText": "0123456789 AaBb GgMm !?:+-.",
     "sourceUrl": "https://github.com/aguegu/BitmapFont",
     "sourceLabel": "来源项目 / 资料页",
-    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。",
+    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。 2026-12-28核验 Solaris 7 简中原盘 EUC Song-Medium16，6763个GB2312汉字与HZK16全同；符号区不同。作者及传播方向待考。",
     "licenseStatus": "已有许可线索",
     "licenseNote": "原仓库工具代码标 GPL-3.0，并不自动授予历史字模权利。后续考据明确提示 HZK 字模并非公有领域；本次仅作样文效果比较，商用须另查授权。",
     "provenance": "直接解码公开 HZK 二进制定长点阵，未从 TTF 栅格化；原始设计者及是否逐点手修尚未证实。",
@@ -1967,6 +1967,11 @@
           "label": "查看源文件或来源",
           "url": "https://github.com/aguegu/BitmapFont/blob/HEAD/font/HZK16",
           "action": "source"
+        },
+        {
+          "label": "Solaris EUC 宋体版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-euc14.md",
+          "action": "reference"
         }
       ],
       "checkedOn": "2026-11-05",
@@ -2300,7 +2305,7 @@
     "asciiText": "0123456789 AaBb GgMm !?:+-.",
     "sourceUrl": "https://github.com/aguegu/BitmapFont",
     "sourceLabel": "来源项目 / 资料页",
-    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。 早期 Macintosh 简体 System 7.1 原盘「宋体24」与 Chinese Language Kit 1.0 的 Song24 数据叉全同；与本条 6,763 个 GB2312 汉字有 6,762 个原位同形，仅「殊」相差 27 点。作为版本证据，不据此判定作者或流传方向。",
+    "notes": "统一新样文；拉丁字宽按源字体保留，可能为全角、半角或原生不等宽。样文覆盖不代表完整字库覆盖。 早期 Macintosh 简体 System 7.1 原盘「宋体24」与 Chinese Language Kit 1.0 的 Song24 数据叉全同；与本条 6,763 个 GB2312 汉字有 6,762 个原位同形，仅「殊」相差 27 点。作为版本证据，不据此判定作者或流传方向。 Solaris 7 简中原盘 EUC Song-Medium24亦有6762/6763汉字全同，仅「殊」差27点。相同差点数不必然代表与Mac为同一变体；未判定作者或传播方向。",
     "licenseStatus": "已有许可线索",
     "licenseNote": "原仓库工具代码标 GPL-3.0，并不自动授予历史字模权利。后续考据明确提示 HZK 字模并非公有领域；本次仅作样文效果比较，商用须另查授权。",
     "provenance": "直接解码公开 HZK 二进制定长点阵，未从 TTF 栅格化；原始设计者及是否逐点手修尚未证实。",
@@ -2340,6 +2345,11 @@
           "label": "早期 Macintosh 原盘与版本对照",
           "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mac-system71-bitmaps.md",
           "action": "method"
+        },
+        {
+          "label": "Solaris EUC 宋体版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-euc14.md",
+          "action": "reference"
         }
       ],
       "checkedOn": "2026-11-05",
@@ -20083,5 +20093,153 @@
       ],
       "checkedOn": "2026-12-22"
     }
+  },
+  {
+    "id": "sun_gb2312_song_14",
+    "name": "Solaris GB2312 宋体 · 14点（14×16字框）",
+    "family": "Solaris GB2312 宋体",
+    "width": 14,
+    "height": 16,
+    "cellWidth": 14,
+    "cellHeight": 16,
+    "designHeight": 14,
+    "heightBasis": "han-ink-grid",
+    "inkWidth": 14,
+    "inkHeight": 14,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "宋体 / 明朝"
+    ],
+    "uses": [
+      "历史屏幕字库"
+    ],
+    "specimen": "assets/specimens/sun_gb2312_song_14.png",
+    "specimenWidth": 168,
+    "specimenHeight": 16,
+    "specimenSha256": "5d1f920183bf528205ed5e9a2c823679e06603a35089bd4cca1ee6c3d022ef91",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "0123456789 AaBb GgMm !?:+-.",
+    "sampleKind": "standard",
+    "coverage": "原库7445字符，其中6763汉字；严格GB2312全部映射到Unicode。中文样句完整，无普通ASCII，省略全空第二行。",
+    "missing": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      " ",
+      "A",
+      "a",
+      "B",
+      "b",
+      "G",
+      "g",
+      "M",
+      "m",
+      "!",
+      "?",
+      ":",
+      "+",
+      "-",
+      "."
+    ],
+    "hanMissing": [],
+    "asciiMissing": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      " ",
+      "A",
+      "a",
+      "B",
+      "b",
+      "G",
+      "g",
+      "M",
+      "m",
+      "!",
+      "?",
+      ":",
+      "+",
+      "-",
+      "."
+    ],
+    "asciiOrigin": "absent",
+    "omittedEmptyLines": [
+      "ascii"
+    ],
+    "sourceUrl": "https://archive.org/details/solaris-7-1199-sparc-cs",
+    "sourceLabel": "Solaris 7 简体中文版原盘资料页",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "14点COPYRIGHT为空。原始字形作者及完整许可未确认；Sun包厂商信息不等于字形作者证明。本站仅展示固定字样，不分发PCF、BDF或完整字模；使用与再分发须另核权利。",
+    "provenance": "Solaris 7 Desktop SPARC 11/99简体中文版原盘，SUNWcxmft包的song14.pcf.Z。包内文件日期1998-07-23，载体版本1999-11，均不是首次设计或发行日期。直接读取原生1-bit PCF，不运行原盘程序，不从矢量轮廓取模。",
+    "nativeEvidence": {
+      "summary": "原PCF完整字框14×16、advance=14、SWIDTH=1000，上下各一空行；全部7445字均可去空行还原14×14，站点固定样图保留原14×16。2026-12-28用通用PCF解析器与系统FreeType逐7445字核对像素、字宽、偏移；Unicode原框BDF及可逆紧凑BDF回读均一致。",
+      "sourceUrl": "https://archive.org/details/solaris-7-1199-sparc-cs",
+      "source_sha256": "523f94245fa2fcf72d82feebaadc2cc3dbe6223191ed3387253a57da136399a0",
+      "sourcePixelSize": 16,
+      "fontAscent": 13,
+      "fontDescent": 3,
+      "sourceGlyphs": 7445,
+      "unicodeMapped": 7445,
+      "basicHan": 6763,
+      "unmappedNativeCodes": 0,
+      "sourceCharsetRegistry": "GB2312.1980",
+      "sourceCharsetEncoding": "0",
+      "actualEncoding": "GB2312.1980-0 GL",
+      "sourceDefaultChar": 8481,
+      "unicodeDefaultChar": 12288,
+      "swidth": 1000,
+      "storageCell": [
+        14,
+        16
+      ],
+      "effectiveHanGrid": [
+        14,
+        14
+      ]
+    },
+    "notes": "2026-12-28复核后按用户新决定恢复14点；旧GB2312的12、20点继续不收录。严格GL区位码按每字节加0x80映射GB2312，共7445字符。原库无半角ASCII或U+0020，不借其他字体补字。与同盘中易GBK14的6763个汉字仅1个逐像素相同，不是GBK扩展的同一字形。26个同字号目录项的本轮比较未发现整库重复；不证明全部字形手绘或独立原创。",
+    "layoutNote": "固定中文单行，按原14px进位拼接，保留14×16字框与上下空行；原ASCII全部缺失，第二行全空而省略，不以其他字体代填。",
+    "priority": 0,
+    "sourceIndex": 250,
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "steps": [],
+      "notice": "从原盘资料页定位 Solaris 7 1199 SPARC Software CS.iso，离线提取 SUNWcxmft 包的 song14.pcf.Z，再用 uncompress 解压；数据及版次、SHA256与编码说明见文档。未确认完整字库再分发许可，不提供公开字库下载。",
+      "links": [
+        {
+          "label": "原盘定位、编码与版本对照",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-euc14.md",
+          "action": "method"
+        },
+        {
+          "label": "查看原盘资料页",
+          "url": "https://archive.org/details/solaris-7-1199-sparc-cs",
+          "action": "source"
+        }
+      ],
+      "checkedOn": "2026-12-28",
+      "type": "method"
+    },
+    "aliases": [
+      "Solaris EUC 宋体",
+      "Song-Medium14",
+      "song14.pcf"
+    ]
   }
 ]

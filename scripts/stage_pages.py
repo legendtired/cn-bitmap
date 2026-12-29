@@ -13,6 +13,8 @@ EXTENSIONS = {'.html', '.css', '.js', '.mjs', '.cjs', '.json', '.md', '.txt',
 LICENSE_FILES = {'scripts/vendor/ftcomp/COPYING', 'third_party/LUCIDE_LICENSE'}
 DENIED_PARTS = {'local-research', 'node_modules', 'private', 'preview',
                 'preview-worker', 'functions', '.git', '.github', '__pycache__'}
+from check_hzk_research_downloads import approved_paths
+BDF_ALLOWLIST=set(approved_paths())
 tracked = subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode().split('\0')
 selected = []
 for name in filter(None, tracked):
@@ -21,7 +23,7 @@ for name in filter(None, tracked):
         continue
     if rel.is_absolute() or '..' in rel.parts or any(p in DENIED_PARTS for p in rel.parts):
         raise SystemExit(f'Unsafe public path: {name}')
-    if name != '.nojekyll' and name not in LICENSE_FILES and rel.suffix.lower() not in EXTENSIONS:
+    if name != '.nojekyll' and name not in LICENSE_FILES and rel.suffix.lower() not in EXTENSIONS and name not in BDF_ALLOWLIST:
         raise SystemExit(f'Unreviewed public file type: {name}')
     if any(p.startswith('.env') for p in rel.parts) or rel.name in {'_worker.js', '_routes.json', 'wrangler.toml', 'wrangler.json', 'wrangler.jsonc'}:
         raise SystemExit(f'Deployment configuration must not be uploaded: {name}')
@@ -31,6 +33,8 @@ for name in filter(None, tracked):
     if src.stat().st_size > 25 * 1024 * 1024:
         raise SystemExit(f'Pages file limit exceeded: {name}')
     selected.append(name)
+if not BDF_ALLOWLIST.issubset(set(selected)):
+    raise SystemExit('Missing manifest-listed research BDF in tracked public staging')
 for required in ['index.html', 'styles.css', 'assets/wordmark.png', 'data/catalog.js']:
     if required not in selected:
         raise SystemExit(f'Missing required public asset: {required}')

@@ -16,7 +16,10 @@ a=p.parse_args()
 if a.command=='build':run([sys.executable,'scripts/generate_static.py'])
 elif a.command=='check':
  run(['node','--check','app.js'])
- run([sys.executable,'scripts/check_solaris_euc14_release.py'])
+ run([sys.executable,'scripts/check_hzk_research_downloads.py'])
+ for n in ('navigation','seo','assets','public_links','workspace','controls','html','mobile-header','detail-pages'):
+  run([sys.executable,f'tests/{n}.test.py'])
+ print('Historical release checks remain snapshot-specific; no prior manifests rewritten.')
  print('Static/logic checks finished. Real-browser checks were not run by this command.')
 elif a.command=='apply-preview':run([sys.executable,'scripts/apply_preview.py','--id',a.id,'--report',a.report,'--reviewed-source-and-glyphs'])
 elif a.command=='research-status':

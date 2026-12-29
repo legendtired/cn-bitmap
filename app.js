@@ -312,66 +312,69 @@
   }
   function detail(row) {
     $('detail-title').textContent = row.name;
-    const list = create('dl', 'detail-list');
-    const permalink = create('a', '', '打开独立资料页'); permalink.href = `fonts/${encodeURIComponent(row.id)}.html`; addDetail(list, '资料页', permalink);
-    addDetail(list, '家族', row.family);
-    const cell = cellDimensions(row);
-    if (row.heightBasis === 'han-ink-grid') { addDetail(list, '筛选依据', `有效中文字面 ${row.designHeight}px，存储字框和空白边距另列`); addDetail(list, '排版说明', row.layoutNote); }
-    if (row.sourceType === 'physical-extraction') addDetail(list, '来源', row.sourceLabel);
-    if (row.heightBasis === 'han-design-grid') { addDetail(list, '筛选依据', `汉字设计格高 ${row.designHeight}px，不是固定字符框或原字体行高`); addDetail(list, '排版说明', row.layoutNote); }
-    if (asArray(row.renderOmitted).length) addDetail(list, '有字形但未绘制', row.renderOmissionNote);
-    addDetail(list, '字符框', cell ? `${cell}${row.heightBasis==='han-ink-grid' ? '（存储空白完整保留；筛选按有效中文字面）' : '（字高筛选以此为准）'}` : null);
-    if (isVariableGrid(row)) { addDetail(list, '字框类型', variableGridLabel(row)); addDetail(list, '设计说明', variableGridNote); }
-    if (isReference(row)) { addDetail(list, '资料类型', row.referenceType || '参考资料'); addDetail(list, '核验边界', row.referenceNote || referenceWarning); }
-    if (row.inkWidth && row.inkHeight) addDetail(list, '字面／墨迹', `${row.inkWidth}×${row.inkHeight} px（不等于字符框大小）`);
-    addDetail(list, '字符范围', row.scripts); addDetail(list, '覆盖说明', row.coverage);
-    addDetail(list, '样本文字', row.text); addDetail(list, row.asciiOrigin === 'fullwidth-native' ? '全角英数样文（非ASCII）' : '拉丁字符', row.asciiOrigin === 'absent' ? null : row.asciiText);
-    addDetail(list, '缺字', isReference(row) ? referenceCoverage : Array.isArray(row.missing) ? row.missing.length ? row.missing.join('、') : '样文无缺字' : row.missing);
-    addDetail(list, '风格', row.styles); addDetail(list, '用途', row.uses);
-    addDetail(list, '授权状态', row.licenseStatus || '尚未确认，请到来源项目核实。');
-    addDetail(list, '许可说明', row.licenseNote); addDetail(list, '字形来源', row.provenance);
-    if (row.acquisitionGuide) {
-      const guide = create('div', 'acquisition-guide');
-      for (const [index, step] of asArray(row.acquisitionGuide.steps).entries()) guide.append(create('p', '', `${index + 1}. ${step}`));
-      if (row.acquisitionGuide.notice) guide.append(create('p', 'acquisition-notice', row.acquisitionGuide.notice));
-      const actions = create('div', 'acquisition-actions');
-      for (const item of asArray(row.acquisitionGuide.links)) {
-        const url = safeSourceUrl(item.url); if (!url) continue;
-        const action = ['font', 'trial', 'contact', 'method', 'reference', 'source', 'license'].includes(item.action) ? item.action : 'source';
-        const link = create('a', `acquisition-button${(['reference', 'source'].includes(action) || actions.childElementCount > 0) ? ' acquisition-button-secondary' : ''}`, item.label || '查看来源');
-        link.dataset.action = action; link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.append(icon('external')); actions.append(link);
-      }
-      if (actions.childElementCount) guide.append(actions);
-      addDetail(list, '获取方式', guide);
+    const root = create('div', 'detail-sections');
+    const preview = create('section', 'detail-modal-preview');
+    const label = isReference(row) ? referenceLabel(row) : '放大观察 · 3×';
+    preview.append(create('p','sample-label',label));
+    const scroll = create('div', isReference(row) ? 'image-scroll reference-scroll' : 'image-scroll');
+    scroll.tabIndex=0; scroll.append(specimenImage(row,isReference(row)?1:3)); preview.append(scroll);
+    if (!isReference(row)) {
+      preview.append(create('p','sample-label native-label','原尺寸 · 1×'));
+      const native = create('div','image-scroll');native.tabIndex=0;native.append(specimenImage(row,1));preview.append(native);
     }
-    addDetail(list, '样张类型', isReference(row) ? '原始资料图，不作为原生像素样张' : row.sampleLabel || (row.sampleKind === 'historical' ? '历史样张：保留来源实际可用字形，不与其他来源拼接' : row.sampleKind === 'partial' ? '统一新样文（缺字位置留空）' : row.sampleKind === 'standard' ? '统一比较样文' : row.sampleKind === 'osd' ? '来源限定字符样张' : null));
-    if (safeSourceUrl(row.sourceUrl)) {
-      const link = create('a', '', row.sourceLabel || '来源项目'); link.href = safeSourceUrl(row.sourceUrl); link.target = '_blank'; link.rel = 'noopener noreferrer'; link.append(icon('external')); addDetail(list, '来源', link);
+    if (row.publicLimit) preview.append(create('p','missing-hint',row.publicLimit));
+    root.append(preview);
+    const intro=create('section','detail-section source-section');
+    intro.append(create('h3','','字库简介'),create('p','detail-description',row.publicBrief));
+    const list=create('dl','detail-list compact-details');
+    addDetail(list,'字号 / 字框',isReference(row)?'原始资料图':cellDimensions(row));
+    if (['han-ink-grid','han-design-grid'].includes(row.heightBasis)) addDetail(list,'有效字面',`${row.designHeight}px`);
+    addDetail(list,'字符范围',row.scripts);addDetail(list,'字符覆盖',row.publicCoverage);addDetail(list,'风格',row.styles);addDetail(list,'用途',row.uses);
+    intro.append(list);root.append(intro);
+    const section=create('section','detail-section source-section acquisition-section');
+    section.append(create('h3','','来源与获取'));
+    const download=row.researchDownload;
+    if(download && /^assets\/hzk-bdf\/HZK(?:11US|12|14|16|16S|16F|24[SFHK])(?:\.source-slots)?\.bdf$/.test(download.file)){
+      const panel=create('details','research-download');panel.append(create('summary','research-download-toggle','BDF 下载'));
+      const body=create('div','research-download-body');
+      const unit=download.mode==='source-slot'?'个原始槽位':'个字形';
+      body.append(create('p','',`${download.glyphCount.toLocaleString('en-US')} ${unit} · ${(download.bytes/1024/1024).toFixed(2)} MiB`),create('p','',download.scope),create('p','acquisition-notice',download.notice));
+      const buttons=create('div','acquisition-actions'),file=create('a','acquisition-button','下载 BDF 文件');
+      file.href=download.file;file.download=download.file.split('/').pop();file.dataset.action='research-bdf';buttons.append(file);body.append(buttons);panel.append(body);section.append(panel);
     }
-    if (row.nativeEvidence) {
-      const evidence = create('div', 'native-evidence');
-      if (typeof row.nativeEvidence === 'object' && !Array.isArray(row.nativeEvidence)) {
-        const labels = { summary: '', method: '提取方式', bitmap_tables: '内嵌位图表', native_ppem: '原生像素尺寸', grid_step: '原生网格步长', maximum_grid_error: '最大网格误差' };
-        for (const [key, value] of Object.entries(row.nativeEvidence)) {
-          if (key === 'sourceUrl' || key === 'sha256') continue;
-          evidence.append(create('p', '', `${labels[key] === '' ? '' : `${labels[key] || key}：`}${formatData(value)}`));
-        }
-        const url = safeSourceUrl(row.nativeEvidence.sourceUrl);
-        if (url) { const link = create('a', '', '查看原生设计来源'); link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.append(icon('external')); evidence.append(link); }
-      } else evidence.textContent = formatData(row.nativeEvidence);
-      addDetail(list, '原生证据', evidence);
+    const sourceUrl=safeSourceUrl(row.sourceUrl);
+    if(sourceUrl){const line=create('p','detail-source'),a=create('a','',row.sourceLabel||'查看原始来源');a.href=sourceUrl;a.target='_blank';a.rel='noopener noreferrer';line.append(a);section.append(line);}
+    else if(row.sourceLabel)section.append(create('p','detail-source',row.sourceLabel));
+    if(row.licenseStatus)section.append(create('p','acquisition-notice',`许可：${row.licenseStatus}`));
+    const guide=row.acquisitionGuide||{},actions=create('div','acquisition-actions'),seen=new Set(sourceUrl?[sourceUrl]:[]);
+    for(const item of asArray(guide.links)){
+      const url=safeSourceUrl(item.url);if(!url||seen.has(url))continue;seen.add(url);
+      const action=['font','trial','contact','method','reference','source','license'].includes(item.action)?item.action:'source';
+      const a=create('a',`acquisition-button${(['reference','source'].includes(action)||actions.childElementCount||download)?' acquisition-button-secondary':''}`,item.label||'查看来源');
+      a.dataset.action=action;a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.append(icon('external'));actions.append(a);
     }
-    for (const related of asArray(row.relatedSources)) {
-      const source = create('div', 'related-source');
-      source.append(create('p', '', `${related.name}${related.version ? `（版本 ${related.version}）` : ''}`));
-      for (const key of ['comparison', 'coverageNote', 'provenance', 'licenseNote']) if (related[key]) source.append(create('p', '', related[key]));
-      const url = safeSourceUrl(related.sourceUrl);
-      if (url) { const link = create('a', '', '查看相关来源'); link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.append(icon('external')); source.append(link); }
-      addDetail(list, '相关来源', source);
+    if(actions.childElementCount)section.append(actions);
+    if(guide.notice||asArray(guide.steps).length){const d=create('details','detail-fold acquisition-help');d.append(create('summary','','获取说明'));const b=create('div','detail-fold-content');for(const s of asArray(guide.steps))b.append(create('p','',s));if(guide.notice)b.append(create('p','',guide.notice));d.append(b);section.append(d);}
+    root.append(section);
+    const technical=create('details','detail-fold technical-details');technical.append(create('summary','','详细技术资料'));const body=create('div','detail-fold-content'),tech=create('dl','detail-list');
+    const fields=[['字形来源',row.provenance],['覆盖范围',row.coverage!==row.publicCoverage?row.coverage:null],['原始字面',row.inkWidth&&row.inkHeight?`${row.inkWidth}×${row.inkHeight} px`:null],['样张排版',row.layoutNote],['样张补充',row.sampleLabel!==row.layoutNote?row.sampleLabel:null],['缺字详情',missingNotice(row)],['许可详情',row.licenseNote],['版本与字形关系',row.notes],['资料核验边界',row.referenceNote],['未绘制字形',row.renderOmissionNote]];
+    const unique=new Set([row.publicBrief]);for(const [k,v] of fields)if(v&&!unique.has(v)){unique.add(v);addDetail(tech,k,v);}
+    const evidence=row.nativeEvidence;
+    if(evidence&&typeof evidence==='object'&&!Array.isArray(evidence)){
+      if(evidence.summary&&!unique.has(evidence.summary))addDetail(tech,'核验方法',evidence.summary);
+      const labels={method:'提取方式',bitmap_tables:'内嵌位图表',native_ppem:'原生像素尺寸',sourcePixelSize:'原始像素字号',storageCell:'原始存储字框',effectiveCell:'有效字框',effectiveHanGrid:'有效汉字字面',fontAscent:'字体上行高度',fontDescent:'字体下行高度',sourceGlyphs:'原始字形数',unicodeMapped:'Unicode 映射数',mappedUnicode:'Unicode 映射数',basicHan:'基本汉字数',gb2312Han:'GB2312 汉字数',big5Han:'Big5 汉字数',printableAscii:'可打印 ASCII 字符数',bitsPerPixel:'每像素位数',bitDepth:'位深',sourceBytes:'源文件字节数',actualEncoding:'原始字符编码',runtimeAdvance:'字进',runtimeBaseline:'基线',source_version:'来源版本',firmwareVersion:'固件版本',fontVersion:'字体版本',source_sha256:'源文件 SHA-256',sourceSha256:'源文件 SHA-256'};
+      const used=new Set();for(const [k,label] of Object.entries(labels)){const v=evidence[k];if(v!==undefined&&v!==null&&(!v||typeof v!=='object'||Array.isArray(v))&&!used.has(label)){addDetail(tech,label,v);used.add(label);}}
+      const url=safeSourceUrl(evidence.sourceUrl);if(url&&url!==sourceUrl){const a=create('a','','查看资料');a.href=url;a.target='_blank';a.rel='noopener noreferrer';addDetail(tech,'核验来源',a);}
+    }else if(evidence)addDetail(tech,'核验方法',evidence);
+    body.append(tech);
+    for(const related of asArray(row.relatedSources)){
+      const source=create('section','related-source');source.append(create('h4','',related.name));
+      for(const k of ['version','comparison','coverageNote','provenance','licenseNote'])if(related[k])source.append(create('p','',related[k]));
+      const url=safeSourceUrl(related.sourceUrl);if(url){const a=create('a','','查看相关来源');a.href=url;a.target='_blank';a.rel='noopener noreferrer';source.append(a);}body.append(source);
     }
-    addDetail(list, '说明', row.notes);
-    const note = create('p', 'license-note', '字体使用与再分发按原来源许可执行。');
-    $('detail-content').replaceChildren(list, note); showDialog($('detail-dialog'));
+    const data=create('a','','查看完整结构化资料');data.href='https://github.com/legendtired/cn-bitmap/blob/main/data/catalog.json';data.target='_blank';data.rel='noopener noreferrer';const line=create('p','license-note');line.append(data);body.append(line);technical.append(body);root.append(technical);
+    const permalink=create('a','','打开独立资料页');permalink.href=`fonts/${encodeURIComponent(row.id)}.html`;const bottom=create('p','document-bottom');bottom.append(permalink);root.append(bottom);
+    $('detail-content').replaceChildren(root);showDialog($('detail-dialog'));
   }
   function specimenImage(row, scale) {
     const reference = isReference(row), image = create('img', reference ? 'specimen-image reference-image' : 'specimen-image'); image.src = row.specimen;

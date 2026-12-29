@@ -28,6 +28,10 @@ for relative in re.findall(r'(?:src|href)="([^"#]+)"', html):
     if url.scheme not in ('https', 'http'):
         assert not url.scheme and not url.netloc, relative
         assert (ROOT / unquote(url.path)).exists(), relative
+import sys
+sys.path.insert(0,str(ROOT/'scripts'))
+from check_hzk_research_downloads import approved_paths
+allowed_bdf=set(approved_paths())
 for p in ROOT.rglob('*'):
-    if p.is_file() and 'local-research' not in p.relative_to(ROOT).parts and '.git' not in p.relative_to(ROOT).parts: assert p.suffix.lower() not in ['.ttf','.otf','.bdf','.pcf','.woff','.woff2','.rom','.bin'], p
-print(f'Asset tests passed: {len(rows)} PNG specimens, dimensions, schema, relative page assets, no font/ROM files.')
+    if p.is_file() and 'local-research' not in p.relative_to(ROOT).parts and '.git' not in p.relative_to(ROOT).parts: assert p.suffix.lower() not in ['.ttf','.otf','.bdf','.pcf','.woff','.woff2','.rom','.bin'] or str(p.relative_to(ROOT)) in allowed_bdf, p
+print(f'Asset tests passed: {len(rows)} PNG specimens, dimensions, schema, relative page assets, only manifest-listed HZK BDF files, no extra font/ROM files.')

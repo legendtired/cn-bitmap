@@ -1,0 +1,112 @@
+{
+  "tomzbj_hzk11us": {
+    "file": "assets/hzk-bdf/HZK11US.bdf",
+    "bytes": 1015037,
+    "sha256": "b2fda389f5dfaa608cefe91ba910a6e4d3688eb4ddbcd786efb408002e886530",
+    "sourceSha256": "9caa46ecd8371415edd34b4eb7cd8645ffc93e562590b99932d67cf2cffc1f43",
+    "mode": "han-only",
+    "glyphCount": 6763,
+    "scope": "Unicode 汉字子集；非汉字和符号未核定，不补写。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk12": {
+    "file": "assets/hzk-bdf/HZK12.bdf",
+    "bytes": 1139166,
+    "sha256": "61f19a20eda2fd2aa291254fa868f0a8ce78faeb4a79b418b8c657ce80ad069c",
+    "sourceSha256": "d83b7f1603e87dd68bebc3a6a159c57909779684188cba790146f59424c28a02",
+    "mode": "unicode",
+    "glyphCount": 7445,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk14": {
+    "file": "assets/hzk-bdf/HZK14.bdf",
+    "bytes": 1213616,
+    "sha256": "d7e8bcce7f6fbd023ab4ea3c9d0b79325d3fb2c40708ddbb8c28d8b8bb431e4c",
+    "sourceSha256": "aa393fb0402103e332b5a208b0207e310fdd29a90b99ec96c243d8ef22715848",
+    "mode": "unicode",
+    "glyphCount": 7445,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk16": {
+    "file": "assets/hzk-bdf/HZK16.bdf",
+    "bytes": 1287034,
+    "sha256": "1790dbb777c270a0b8f658f2fdad0a1317a4dd80a1fffadb80922c860cd7b106",
+    "sourceSha256": "0a757c641b211419868af188f4a90b2010fcd7620373073a8bc7c1dd848eefdf",
+    "mode": "unicode",
+    "glyphCount": 7439,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk16s": {
+    "file": "assets/hzk-bdf/HZK16S.bdf",
+    "bytes": 1288068,
+    "sha256": "ba87ebc716e0423e4002f4c8b4760e9315c21b52a11feff64f1f0ad21a088733",
+    "sourceSha256": "c23b84cb16e7a2b3973b9034082c5f66950663c6490d7bb51df16232c9a08dea",
+    "mode": "unicode",
+    "glyphCount": 7445,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk24f": {
+    "file": "assets/hzk-bdf/HZK24F.bdf",
+    "bytes": 1943228,
+    "sha256": "169aee7121d1949106b494212e44d128dc5ddf27a3e9a9b682cc6ef237835f8e",
+    "sourceSha256": "f20d9d3b84dd54dd4e8c21a65b21c8fee48027671379939212bd314945501073",
+    "mode": "unicode",
+    "glyphCount": 7445,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk24s": {
+    "file": "assets/hzk-bdf/HZK24S.bdf",
+    "bytes": 1943228,
+    "sha256": "37c01ad2b480b5306c3b8a50511960a529d7b760600ef1bc4815d72c439e561d",
+    "sourceSha256": "5e655cc1cb2b6d2250906b1bfd9c9f1005e8f82a9393fc4dd383b2c9953b9f27",
+    "mode": "unicode",
+    "glyphCount": 7445,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk24k": {
+    "file": "assets/hzk-bdf/HZK24K.bdf",
+    "bytes": 1943228,
+    "sha256": "e536919acecbd7856ba823404bbb1ac9c59f0e1f7f1e21245c5d7a7bca65fd8d",
+    "sourceSha256": "49b073be075cc6c5f11cc4f00c837ba607cfe52c3ebd06fb37708c9785bdb9c9",
+    "mode": "unicode",
+    "glyphCount": 7445,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk24h": {
+    "file": "assets/hzk-bdf/HZK24H.bdf",
+    "bytes": 1943228,
+    "sha256": "17796abc5daacd6359394f388588757dbd2ffbad63b01d388698cf7072582f54",
+    "sourceSha256": "4ba303f31a483739535e74b0ce5599f8701e85e044492a245ae7581d4c647750",
+    "mode": "unicode",
+    "glyphCount": 7445,
+    "scope": "Unicode；源 GB2312 槽位严格映射，保留全角字宽，不补半角 ASCII。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  },
+  "hzk_hzk16f": {
+    "file": "assets/hzk-bdf/HZK16F.source-slots.bdf",
+    "bytes": 1413965,
+    "sha256": "f9af5e6d6b00c38478e0383d880be218132c6a9e72ed4227a9f0cfa2db03a8b3",
+    "sourceSha256": "e94400a4ac1a80f8681169324d45d39b360c7260d3157876500812c81010642b",
+    "mode": "source-slot",
+    "glyphCount": 8368,
+    "scope": "SOURCE.SLOT 原始槽位；非 Unicode，不能当作普通汉字编码直接使用。",
+    "source": "来源文件、精确版本与转换方法见本页资料链接。",
+    "notice": "供历史研究参考。原始字模权属及完整许可尚待核实；本转换件不构成任何商用或再分发授权。"
+  }
+}
